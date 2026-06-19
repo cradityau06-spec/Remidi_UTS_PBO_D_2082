@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Remidi_UTS_PBO_D_2082": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
